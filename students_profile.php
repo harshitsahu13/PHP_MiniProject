@@ -139,7 +139,7 @@ mysqli_close($conn);
 
                 <!-- <a href="index.html">Home</a> -->
 
-                <a style='color:rgb(0, 220, 99);' href="student_profile.php" class="active">
+                <a style='color:rgb(0, 220, 99);' href="students_profile.php" class="active">
                     My Profile
                 </a>
 

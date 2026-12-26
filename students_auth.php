@@ -1,4 +1,3 @@
-```php
 <?php
 
 // ==========================================
@@ -203,4 +202,3 @@ header("Location: students_profile.php");
 exit;
 
 ?>
-```

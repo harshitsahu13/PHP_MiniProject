@@ -1,4 +1,3 @@
-```php
 <?php
 
 // ==========================================
@@ -31,4 +30,3 @@ header("Location: students_login.html");
 exit;
 
 ?>
-```
